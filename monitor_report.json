@@ -1,11 +1,11 @@
 {
   "login": "gameuser10000",
-  "generated": "2026-12-27T14:57:38.388275+08:00",
+  "generated": "2026-12-28T02:17:03.926917+08:00",
   "counts": {
     "0": 12,
     "1": 1,
-    "2": 1,
-    "3": 4
+    "2": 19,
+    "3": 5
   },
   "workflows": [
     {
@@ -17,7 +17,7 @@
       "reasons": [
         "最近一次运行失败（#144）",
         "近 15 次运行失败 15 次",
-        "按 cron 正常（最近应触发 12-27 08:40 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 12-28 00:03 北京，已有对应运行）"
       ],
       "last_time": "2026-12-27T14:31:16+08:00",
       "last_conclusion": "failure",
@@ -49,7 +49,7 @@
       "reasons": [
         "最近一次运行失败（#136）",
         "近 15 次运行失败 15 次",
-        "按 cron 正常（最近应触发 12-27 00:20 北京，已有对应运行）"
+        "最近应触发 12-28 00:20 北京，仍在 GitHub 调度宽限期内"
       ],
       "last_time": "2026-12-27T04:08:07+08:00",
       "last_conclusion": "failure",
@@ -69,6 +69,273 @@
       "last_time": "2026-12-18T01:03:20+08:00",
       "last_conclusion": "failure",
       "url": "https://github.com/gameuser10000/nte-auto-sign/actions/workflows/.github/workflows/auto-sign.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/xiaomi-community-auto",
+      "name": "小米社区每日任务",
+      "state": "active",
+      "level": 3,
+      "title": "异常",
+      "reasons": [
+        "最近一次运行失败（#91）",
+        "按 cron 正常（最近应触发 12-27 14:17 北京，已有对应运行）"
+      ],
+      "last_time": "2026-12-27T21:14:10+08:00",
+      "last_conclusion": "failure",
+      "url": "https://github.com/gameuser10000/xiaomi-community-auto/actions/workflows/.github/workflows/checkin.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/HGhub-private",
+      "name": "Developer documentation",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/HGhub-private/actions/workflows/.github/workflows/docs.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/HGhub-private",
+      "name": "Plugin player checks",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/HGhub-private/actions/workflows/.github/workflows/playback.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/HGhub-private",
+      "name": "Release",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/HGhub-private/actions/workflows/.github/workflows/release.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/Hentai-Park-private",
+      "name": "Apple builds",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/ios.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/Hentai-Park-private",
+      "name": "Native platform build",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/build.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/Hentai-Park-private",
+      "name": "PR policy",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/attribution.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/Hentai-Park-private",
+      "name": "Publish official sources",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/publish-sources.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/Hentai-Park-private",
+      "name": "Publish official tag translations",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/publish-tag-translations.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/Hentai-Park-private",
+      "name": "Release checks",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/check.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/Hentai-Park-private",
+      "name": "Web Docker",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/web-docker.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/Hentai-Park-private",
+      "name": "Web Release",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/web-release.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/Hentai-Park-private",
+      "name": "Web checks",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/web-ci.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/Hentai-Park-private",
+      "name": "Windows Release",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/windows-release.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/Hentai-Park-private",
+      "name": "Windows checks",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/windows-ci.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/Hentai-Park-private",
+      "name": "全平台发布",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/release.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/Kazumi-private",
+      "name": "PR workflow",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/Kazumi-private/actions/workflows/.github/workflows/pr.yaml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/Kazumi-private",
+      "name": "Qoder PR review",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/Kazumi-private/actions/workflows/.github/workflows/qoder-review.yaml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/Kazumi-private",
+      "name": "release",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/Kazumi-private/actions/workflows/.github/workflows/release.yaml",
       "reward": null
     },
     {
@@ -94,7 +361,7 @@
       "reasons": [
         "命中忽略规则；实际 state=active"
       ],
-      "last_time": "2026-12-27T14:57:06+08:00",
+      "last_time": "2026-12-28T02:16:20+08:00",
       "last_conclusion": null,
       "url": "https://github.com/gameuser10000/LWAT/actions/workflows/.github/workflows/monitor.yml",
       "reward": null
@@ -106,12 +373,26 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-27 01:03 北京，已有对应运行）"
+        "最近应触发 12-28 01:03 北京，仍在 GitHub 调度宽限期内"
       ],
       "last_time": "2026-12-27T04:45:49+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/2048/actions/workflows/.github/workflows/checkin.yml",
-      "reward": "金币+112 · 余额 10447"
+      "reward": "今日已签到"
+    },
+    {
+      "repo": "gameuser10000/Hentai-Park-private",
+      "name": "Linux desktop",
+      "state": "active",
+      "level": 0,
+      "title": "正常",
+      "reasons": [
+        "运行正常"
+      ],
+      "last_time": "2026-12-27T19:40:22+08:00",
+      "last_conclusion": "success",
+      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/linux-release.yml",
+      "reward": null
     },
     {
       "repo": "gameuser10000/bika-checkin",
@@ -164,7 +445,7 @@
       "reasons": [
         "运行正常"
       ],
-      "last_time": "2026-12-27T01:52:57+08:00",
+      "last_time": "2026-12-27T14:57:41+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/gh-status/actions/workflows/dynamic/pages/pages-build-deployment",
       "reward": null
@@ -204,12 +485,12 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-27 12:37 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 12-27 19:23 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-27T13:51:56+08:00",
+      "last_time": "2026-12-28T01:24:43+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/microsoft-rewards-auto/actions/workflows/.github/workflows/rewards.yml",
-      "reward": "积分+0 · 余额 12947"
+      "reward": "积分+0 · 余额 12952"
     },
     {
       "repo": "gameuser10000/mihoyo-checkin",
@@ -218,9 +499,9 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-27 12:00 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 12-28 00:03 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-27T04:00:32+08:00",
+      "last_time": "2026-12-27T18:45:25+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/mihoyo-checkin/actions/workflows/.github/workflows/checkin.yml",
       "reward": "冒险家的经验 x3 · 遗失晶块 x2"
@@ -232,7 +513,7 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-27 01:30 北京，已有对应运行）"
+        "最近应触发 12-28 01:30 北京，仍在 GitHub 调度宽限期内"
       ],
       "last_time": "2026-12-27T05:00:32+08:00",
       "last_conclusion": "success",
@@ -252,20 +533,6 @@
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/nte-auto-sign/actions/workflows/.github/workflows/temp-build-windows.yml",
       "reward": null
-    },
-    {
-      "repo": "gameuser10000/xiaomi-community-auto",
-      "name": "小米社区每日任务",
-      "state": "active",
-      "level": 0,
-      "title": "正常",
-      "reasons": [
-        "按 cron 正常（最近应触发 12-27 14:17 北京，已有对应运行）"
-      ],
-      "last_time": "2026-12-27T13:42:38+08:00",
-      "last_conclusion": "success",
-      "url": "https://github.com/gameuser10000/xiaomi-community-auto/actions/workflows/.github/workflows/checkin.yml",
-      "reward": "成长值+4 · 余额 1397"
     }
   ]
 }
