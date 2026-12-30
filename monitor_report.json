@@ -1,13 +1,28 @@
 {
   "login": "gameuser10000",
-  "generated": "2026-12-30T15:46:28.061365+08:00",
+  "generated": "2026-12-31T03:58:33.844817+08:00",
   "counts": {
     "0": 13,
     "1": 1,
-    "2": 33,
-    "3": 4
+    "2": 45,
+    "3": 5
   },
   "workflows": [
+    {
+      "repo": "gameuser10000/Hentai-Park-private",
+      "name": "Linux desktop",
+      "state": "active",
+      "level": 3,
+      "title": "异常",
+      "reasons": [
+        "最近一次运行失败（#35）",
+        "近 15 次运行失败 15 次"
+      ],
+      "last_time": "2026-12-30T21:33:34+08:00",
+      "last_conclusion": "failure",
+      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/linux-release.yml",
+      "reward": null
+    },
     {
       "repo": "gameuser10000/LWAT",
       "name": "LW Forum Auto Check-in",
@@ -17,7 +32,7 @@
       "reasons": [
         "最近一次运行失败（#150）",
         "近 15 次运行失败 15 次",
-        "按 cron 正常（最近应触发 12-30 08:40 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 12-31 00:03 北京，已有对应运行）"
       ],
       "last_time": "2026-12-30T15:13:30+08:00",
       "last_conclusion": "failure",
@@ -49,7 +64,7 @@
       "reasons": [
         "最近一次运行失败（#142）",
         "近 15 次运行失败 15 次",
-        "按 cron 正常（最近应触发 12-30 00:20 北京，已有对应运行）"
+        "最近应触发 12-31 00:20 北京，仍在 GitHub 调度宽限期内"
       ],
       "last_time": "2026-12-30T06:13:13+08:00",
       "last_conclusion": "failure",
@@ -311,21 +326,6 @@
     },
     {
       "repo": "gameuser10000/Hentai-Park-private",
-      "name": "Linux desktop",
-      "state": "active",
-      "level": 2,
-      "title": "警告",
-      "reasons": [
-        "有任务正在运行",
-        "近 15 次运行失败 13 次"
-      ],
-      "last_time": "2026-12-30T15:39:33+08:00",
-      "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/linux-release.yml",
-      "reward": null
-    },
-    {
-      "repo": "gameuser10000/Hentai-Park-private",
       "name": "Native platform build",
       "state": "active",
       "level": 2,
@@ -521,6 +521,188 @@
       "reward": null
     },
     {
+      "repo": "gameuser10000/NightPark-Lite",
+      "name": "Apple builds",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/NightPark-Lite/actions/workflows/.github/workflows/ios.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/NightPark-Lite",
+      "name": "Linux desktop",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/NightPark-Lite/actions/workflows/.github/workflows/linux-release.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/NightPark-Lite",
+      "name": "Native platform build",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/NightPark-Lite/actions/workflows/.github/workflows/build.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/NightPark-Lite",
+      "name": "PR policy",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/NightPark-Lite/actions/workflows/.github/workflows/attribution.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/NightPark-Lite",
+      "name": "Publish official sources",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/NightPark-Lite/actions/workflows/.github/workflows/publish-sources.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/NightPark-Lite",
+      "name": "Publish official tag translations",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/NightPark-Lite/actions/workflows/.github/workflows/publish-tag-translations.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/NightPark-Lite",
+      "name": "Release checks",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/NightPark-Lite/actions/workflows/.github/workflows/check.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/NightPark-Lite",
+      "name": "Web Docker",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/NightPark-Lite/actions/workflows/.github/workflows/web-docker.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/NightPark-Lite",
+      "name": "Web Release",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/NightPark-Lite/actions/workflows/.github/workflows/web-release.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/NightPark-Lite",
+      "name": "Web checks",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/NightPark-Lite/actions/workflows/.github/workflows/web-ci.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/NightPark-Lite",
+      "name": "Windows Release",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/NightPark-Lite/actions/workflows/.github/workflows/windows-release.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/NightPark-Lite",
+      "name": "Windows checks",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/NightPark-Lite/actions/workflows/.github/workflows/windows-ci.yml",
+      "reward": null
+    },
+    {
+      "repo": "gameuser10000/NightPark-Lite",
+      "name": "全平台发布",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/gameuser10000/NightPark-Lite/actions/workflows/.github/workflows/release.yml",
+      "reward": null
+    },
+    {
       "repo": "gameuser10000/jm-checkin",
       "name": "Keep Workflow Alive",
       "state": "active",
@@ -543,7 +725,7 @@
       "reasons": [
         "命中忽略规则；实际 state=active"
       ],
-      "last_time": "2026-12-30T15:45:27+08:00",
+      "last_time": "2026-12-31T03:57:31+08:00",
       "last_conclusion": null,
       "url": "https://github.com/gameuser10000/LWAT/actions/workflows/.github/workflows/monitor.yml",
       "reward": null
@@ -555,12 +737,12 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-30 01:03 北京，已有对应运行）"
+        "最近应触发 12-31 01:03 北京，仍在 GitHub 调度宽限期内"
       ],
       "last_time": "2026-12-30T06:39:58+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/2048/actions/workflows/.github/workflows/checkin.yml",
-      "reward": "金币+162 · 余额 10952"
+      "reward": "今日已签到"
     },
     {
       "repo": "gameuser10000/bika-checkin",
@@ -627,7 +809,7 @@
       "reasons": [
         "运行正常"
       ],
-      "last_time": "2026-12-30T04:32:41+08:00",
+      "last_time": "2026-12-30T15:46:31+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/gh-status/actions/workflows/dynamic/pages/pages-build-deployment",
       "reward": null
@@ -667,9 +849,9 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-30 12:37 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 12-30 19:23 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-30T14:37:56+08:00",
+      "last_time": "2026-12-31T02:30:24+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/microsoft-rewards-auto/actions/workflows/.github/workflows/rewards.yml",
       "reward": "积分+0 · 余额 12952"
@@ -681,9 +863,9 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-30 12:00 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 12-31 00:03 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-30T06:06:48+08:00",
+      "last_time": "2026-12-30T19:21:58+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/gameuser10000/mihoyo-checkin/actions/workflows/.github/workflows/checkin.yml",
       "reward": "摩拉 x5000 · 信用点 x5000"
@@ -695,7 +877,7 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-30 01:30 北京，已有对应运行）"
+        "最近应触发 12-31 01:30 北京，仍在 GitHub 调度宽限期内"
       ],
       "last_time": "2026-12-30T06:46:22+08:00",
       "last_conclusion": "success",
