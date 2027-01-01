@@ -1,58 +1,13 @@
 {
   "login": "Astra9K",
-  "generated": "2027-01-01T15:59:56.892441+08:00",
+  "generated": "2027-01-02T04:36:35.638157+08:00",
   "counts": {
     "0": 14,
     "1": 1,
-    "2": 50,
-    "3": 8
+    "2": 19,
+    "3": 5
   },
   "workflows": [
-    {
-      "repo": "Astra9K/Hentai",
-      "name": "Flutter 2.0 multi-platform",
-      "state": "active",
-      "level": 3,
-      "title": "异常",
-      "reasons": [
-        "最近一次运行失败（#10）",
-        "近 10 次运行失败 8 次"
-      ],
-      "last_time": "2027-01-01T02:40:25+08:00",
-      "last_conclusion": "failure",
-      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/flutter2-platforms.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai",
-      "name": "Hentai macOS release smoke",
-      "state": "active",
-      "level": 3,
-      "title": "异常",
-      "reasons": [
-        "最近一次运行失败（#6）",
-        "近 6 次运行失败 5 次"
-      ],
-      "last_time": "2026-12-31T14:09:32+08:00",
-      "last_conclusion": "failure",
-      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/macos-release-smoke.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai-Park-private",
-      "name": "Linux desktop",
-      "state": "active",
-      "level": 3,
-      "title": "异常",
-      "reasons": [
-        "最近一次运行失败（#35）",
-        "近 15 次运行失败 15 次"
-      ],
-      "last_time": "2026-12-30T21:33:34+08:00",
-      "last_conclusion": "failure",
-      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/linux-release.yml",
-      "reward": null
-    },
     {
       "repo": "Astra9K/LWAT",
       "name": "LW Forum Auto Check-in",
@@ -62,7 +17,7 @@
       "reasons": [
         "最近一次运行失败（#154）",
         "近 15 次运行失败 15 次",
-        "按 cron 正常（最近应触发 01-01 08:40 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 01-02 00:03 北京，已有对应运行）"
       ],
       "last_time": "2027-01-01T15:37:14+08:00",
       "last_conclusion": "failure",
@@ -94,7 +49,7 @@
       "reasons": [
         "最近一次运行失败（#146）",
         "近 15 次运行失败 15 次",
-        "按 cron 正常（最近应触发 01-01 00:20 北京，已有对应运行）"
+        "最近应触发 01-02 00:20 北京，仍在 GitHub 调度宽限期内"
       ],
       "last_time": "2027-01-01T05:52:00+08:00",
       "last_conclusion": "failure",
@@ -171,260 +126,6 @@
       "last_time": null,
       "last_conclusion": null,
       "url": "https://github.com/Astra9K/HGhub-private/actions/workflows/.github/workflows/release.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai",
-      "name": "Apple Rust Diag",
-      "state": "active",
-      "level": 2,
-      "title": "警告",
-      "reasons": [
-        "最近一次结论: cancelled"
-      ],
-      "last_time": "2026-12-31T10:41:31+08:00",
-      "last_conclusion": "cancelled",
-      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/apple-rust-diag.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai",
-      "name": "Apple builds",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/ios.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai",
-      "name": "Flutter 2.0 Apple only",
-      "state": "active",
-      "level": 2,
-      "title": "警告",
-      "reasons": [
-        "近 15 次运行失败 4 次",
-        "但最近一次已成功，属可恢复波动"
-      ],
-      "last_time": "2026-12-31T13:14:16+08:00",
-      "last_conclusion": "success",
-      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/flutter2-apple.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai",
-      "name": "Flutter 2.0 HarmonyOS HAP",
-      "state": "active",
-      "level": 2,
-      "title": "警告",
-      "reasons": [
-        "近 6 次运行失败 3 次",
-        "但最近一次已成功，属可恢复波动"
-      ],
-      "last_time": "2026-12-31T13:39:33+08:00",
-      "last_conclusion": "success",
-      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/flutter2-harmony.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai",
-      "name": "Linux desktop",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/linux-release.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai",
-      "name": "Native platform build",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/build.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai",
-      "name": "PR policy",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/attribution.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai",
-      "name": "Publish Android OTA channel",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/android-ota-publish.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai",
-      "name": "Publish official sources",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/publish-sources.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai",
-      "name": "Publish official tag translations",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/publish-tag-translations.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai",
-      "name": "Release checks",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/check.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai",
-      "name": "Runner Probe",
-      "state": "active",
-      "level": 2,
-      "title": "警告",
-      "reasons": [
-        "最近一次结论: cancelled"
-      ],
-      "last_time": "2026-12-31T09:00:30+08:00",
-      "last_conclusion": "cancelled",
-      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/runner-probe.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai",
-      "name": "Web Docker",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/web-docker.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai",
-      "name": "Web Release",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/web-release.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai",
-      "name": "Web checks",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/web-ci.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai",
-      "name": "Windows Release",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/windows-release.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai",
-      "name": "Windows checks",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/windows-ci.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai",
-      "name": "全平台发布",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/release.yml",
       "reward": null
     },
     {
@@ -610,174 +311,6 @@
       "reward": null
     },
     {
-      "repo": "Astra9K/Hentai-Park-private",
-      "name": "Apple builds",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/ios.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai-Park-private",
-      "name": "Native platform build",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/build.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai-Park-private",
-      "name": "PR policy",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/attribution.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai-Park-private",
-      "name": "Publish official sources",
-      "state": "active",
-      "level": 2,
-      "title": "警告",
-      "reasons": [
-        "最近一次结论: skipped"
-      ],
-      "last_time": "2026-12-29T08:33:27+08:00",
-      "last_conclusion": "skipped",
-      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/publish-sources.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai-Park-private",
-      "name": "Publish official tag translations",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/publish-tag-translations.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai-Park-private",
-      "name": "Release checks",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/check.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai-Park-private",
-      "name": "Web Docker",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/web-docker.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai-Park-private",
-      "name": "Web Release",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/web-release.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai-Park-private",
-      "name": "Web checks",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/web-ci.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai-Park-private",
-      "name": "Windows Release",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/windows-release.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai-Park-private",
-      "name": "Windows checks",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/windows-ci.yml",
-      "reward": null
-    },
-    {
-      "repo": "Astra9K/Hentai-Park-private",
-      "name": "全平台发布",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/release.yml",
-      "reward": null
-    },
-    {
       "repo": "Astra9K/Kazumi-private",
       "name": "PR workflow",
       "state": "active",
@@ -820,20 +353,6 @@
       "reward": null
     },
     {
-      "repo": "Astra9K/jm-checkin",
-      "name": "Keep Workflow Alive",
-      "state": "active",
-      "level": 2,
-      "title": "从未运行",
-      "reasons": [
-        "工作流处于 active，但没有任何运行记录"
-      ],
-      "last_time": null,
-      "last_conclusion": null,
-      "url": "https://github.com/Astra9K/jm-checkin/actions/workflows/.github/workflows/keepalive.yml",
-      "reward": null
-    },
-    {
       "repo": "Astra9K/LWAT",
       "name": "GitHub Actions 全账号监控",
       "state": "active",
@@ -842,7 +361,7 @@
       "reasons": [
         "命中忽略规则；实际 state=active"
       ],
-      "last_time": "2027-01-01T15:58:52+08:00",
+      "last_time": "2027-01-02T04:35:51+08:00",
       "last_conclusion": null,
       "url": "https://github.com/Astra9K/LWAT/actions/workflows/.github/workflows/monitor.yml",
       "reward": null
@@ -854,26 +373,12 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 01-01 01:03 北京，已有对应运行）"
+        "最近应触发 01-02 01:03 北京，仍在 GitHub 调度宽限期内"
       ],
       "last_time": "2027-01-01T06:36:39+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/Astra9K/2048/actions/workflows/.github/workflows/checkin.yml",
-      "reward": "金币+167 · 余额 11249"
-    },
-    {
-      "repo": "Astra9K/Hentai",
-      "name": "Check Intel release artifact",
-      "state": "active",
-      "level": 0,
-      "title": "正常",
-      "reasons": [
-        "运行正常"
-      ],
-      "last_time": "2026-12-31T14:14:22+08:00",
-      "last_conclusion": "success",
-      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/check-intel.yml",
-      "reward": null
+      "reward": "今日已签到"
     },
     {
       "repo": "Astra9K/bika-checkin",
@@ -940,7 +445,7 @@
       "reasons": [
         "运行正常"
       ],
-      "last_time": "2027-01-01T09:44:27+08:00",
+      "last_time": "2027-01-01T16:00:00+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/Astra9K/gh-status/actions/workflows/dynamic/pages/pages-build-deployment",
       "reward": null
@@ -960,15 +465,29 @@
       "reward": "金币+10 · 余额 5735 · EXP+10"
     },
     {
+      "repo": "Astra9K/jm-checkin",
+      "name": "Keep Workflow Alive",
+      "state": "active",
+      "level": 0,
+      "title": "正常",
+      "reasons": [
+        "按 cron 正常（最近应触发 01-01 10:00 北京，已有对应运行）"
+      ],
+      "last_time": "2027-01-01T17:24:11+08:00",
+      "last_conclusion": "success",
+      "url": "https://github.com/Astra9K/jm-checkin/actions/workflows/.github/workflows/keepalive.yml",
+      "reward": null
+    },
+    {
       "repo": "Astra9K/microsoft-rewards-auto",
       "name": "Keep Alive",
       "state": "active",
       "level": 0,
       "title": "正常",
       "reasons": [
-        "最近应触发 01-01 11:00 北京，仍在 GitHub 调度宽限期内"
+        "按 cron 正常（最近应触发 01-01 11:00 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-02T04:23:05+08:00",
+      "last_time": "2027-01-01T18:39:14+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/Astra9K/microsoft-rewards-auto/actions/workflows/.github/workflows/keepalive.yml",
       "reward": null
@@ -980,12 +499,12 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 01-01 12:37 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 01-01 19:23 北京，已有对应运行）"
       ],
-      "last_time": "2027-01-01T15:01:33+08:00",
+      "last_time": "2027-01-02T02:53:33+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/Astra9K/microsoft-rewards-auto/actions/workflows/.github/workflows/rewards.yml",
-      "reward": "积分+0 · 余额 12952"
+      "reward": "积分+0 · 余额 12967"
     },
     {
       "repo": "Astra9K/mihoyo-checkin",
@@ -994,9 +513,9 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 01-01 12:00 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 01-02 00:03 北京，已有对应运行）"
       ],
-      "last_time": "2027-01-01T05:47:47+08:00",
+      "last_time": "2027-01-01T19:54:20+08:00",
       "last_conclusion": "success",
       "url": "https://github.com/Astra9K/mihoyo-checkin/actions/workflows/.github/workflows/checkin.yml",
       "reward": "冒险家的经验 x3 · 冒险记录 x2"
@@ -1008,7 +527,7 @@
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 01-01 01:30 北京，已有对应运行）"
+        "最近应触发 01-02 01:30 北京，仍在 GitHub 调度宽限期内"
       ],
       "last_time": "2027-01-01T06:45:05+08:00",
       "last_conclusion": "success",
