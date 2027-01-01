@@ -1,15 +1,15 @@
 {
-  "login": "gameuser10000",
-  "generated": "2027-01-01T04:18:24.351675+08:00",
+  "login": "Astra9K",
+  "generated": "2027-01-01T15:59:56.892441+08:00",
   "counts": {
     "0": 14,
     "1": 1,
-    "2": 49,
-    "3": 7
+    "2": 50,
+    "3": 8
   },
   "workflows": [
     {
-      "repo": "gameuser10000/Hentai",
+      "repo": "Astra9K/Hentai",
       "name": "Flutter 2.0 multi-platform",
       "state": "active",
       "level": 3,
@@ -20,12 +20,12 @@
       ],
       "last_time": "2027-01-01T02:40:25+08:00",
       "last_conclusion": "failure",
-      "url": "https://github.com/gameuser10000/Hentai/actions/workflows/.github/workflows/flutter2-platforms.yml",
+      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/flutter2-platforms.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai",
-      "name": "NightPark macOS release smoke",
+      "repo": "Astra9K/Hentai",
+      "name": "Hentai macOS release smoke",
       "state": "active",
       "level": 3,
       "title": "异常",
@@ -35,11 +35,11 @@
       ],
       "last_time": "2026-12-31T14:09:32+08:00",
       "last_conclusion": "failure",
-      "url": "https://github.com/gameuser10000/Hentai/actions/workflows/.github/workflows/macos-release-smoke.yml",
+      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/macos-release-smoke.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park-private",
+      "repo": "Astra9K/Hentai-Park-private",
       "name": "Linux desktop",
       "state": "active",
       "level": 3,
@@ -50,59 +50,74 @@
       ],
       "last_time": "2026-12-30T21:33:34+08:00",
       "last_conclusion": "failure",
-      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/linux-release.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/linux-release.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/LWAT",
+      "repo": "Astra9K/LWAT",
       "name": "LW Forum Auto Check-in",
       "state": "active",
       "level": 3,
       "title": "异常",
       "reasons": [
-        "最近一次运行失败（#152）",
+        "最近一次运行失败（#154）",
         "近 15 次运行失败 15 次",
-        "按 cron 正常（最近应触发 01-01 00:03 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 01-01 08:40 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-31T15:18:13+08:00",
+      "last_time": "2027-01-01T15:37:14+08:00",
       "last_conclusion": "failure",
-      "url": "https://github.com/gameuser10000/LWAT/actions/workflows/.github/workflows/checkin.yml",
+      "url": "https://github.com/Astra9K/LWAT/actions/workflows/.github/workflows/checkin.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/jd-bean-bot",
+      "repo": "Astra9K/jd-bean-bot",
       "name": "京东京豆自动签到",
       "state": "active",
       "level": 3,
       "title": "异常",
       "reasons": [
-        "最近一次运行失败（#76）",
-        "近 15 次运行失败 14 次",
-        "按 cron 正常（最近应触发 12-31 08:20 北京，已有对应运行）"
+        "最近一次运行失败（#77）",
+        "近 15 次运行失败 15 次",
+        "按 cron 正常（最近应触发 01-01 08:20 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-31T14:47:17+08:00",
+      "last_time": "2027-01-01T15:12:46+08:00",
       "last_conclusion": "failure",
-      "url": "https://github.com/gameuser10000/jd-bean-bot/actions/workflows/.github/workflows/jd-bean.yml",
+      "url": "https://github.com/Astra9K/jd-bean-bot/actions/workflows/.github/workflows/jd-bean.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/kuro-sign-bot",
+      "repo": "Astra9K/kuro-sign-bot",
       "name": "kuro-month-sign",
       "state": "active",
       "level": 3,
       "title": "异常",
       "reasons": [
-        "最近一次运行失败（#144）",
+        "最近一次运行失败（#146）",
         "近 15 次运行失败 15 次",
-        "最近应触发 01-01 00:20 北京，仍在 GitHub 调度宽限期内"
+        "按 cron 正常（最近应触发 01-01 00:20 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-31T06:05:28+08:00",
+      "last_time": "2027-01-01T05:52:00+08:00",
       "last_conclusion": "failure",
-      "url": "https://github.com/gameuser10000/kuro-sign-bot/actions/workflows/.github/workflows/sign.yml",
+      "url": "https://github.com/Astra9K/kuro-sign-bot/actions/workflows/.github/workflows/sign.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/nte-auto-sign",
+      "repo": "Astra9K/mjy22333.github.io",
+      "name": "pages-build-deployment",
+      "state": "active",
+      "level": 3,
+      "title": "异常",
+      "reasons": [
+        "最近一次运行失败（#4）",
+        "近 2 次运行失败 2 次"
+      ],
+      "last_time": "2027-01-01T09:44:20+08:00",
+      "last_conclusion": "failure",
+      "url": "https://github.com/Astra9K/mjy22333.github.io/actions/workflows/dynamic/pages/pages-build-deployment",
+      "reward": null
+    },
+    {
+      "repo": "Astra9K/nte-auto-sign",
       "name": "Auto Sign",
       "state": "active",
       "level": 3,
@@ -113,11 +128,11 @@
       ],
       "last_time": "2026-12-18T01:03:20+08:00",
       "last_conclusion": "failure",
-      "url": "https://github.com/gameuser10000/nte-auto-sign/actions/workflows/.github/workflows/auto-sign.yml",
+      "url": "https://github.com/Astra9K/nte-auto-sign/actions/workflows/.github/workflows/auto-sign.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/HGhub-private",
+      "repo": "Astra9K/HGhub-private",
       "name": "Developer documentation",
       "state": "active",
       "level": 2,
@@ -127,11 +142,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/HGhub-private/actions/workflows/.github/workflows/docs.yml",
+      "url": "https://github.com/Astra9K/HGhub-private/actions/workflows/.github/workflows/docs.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/HGhub-private",
+      "repo": "Astra9K/HGhub-private",
       "name": "Plugin player checks",
       "state": "active",
       "level": 2,
@@ -141,11 +156,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/HGhub-private/actions/workflows/.github/workflows/playback.yml",
+      "url": "https://github.com/Astra9K/HGhub-private/actions/workflows/.github/workflows/playback.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/HGhub-private",
+      "repo": "Astra9K/HGhub-private",
       "name": "Release",
       "state": "active",
       "level": 2,
@@ -155,11 +170,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/HGhub-private/actions/workflows/.github/workflows/release.yml",
+      "url": "https://github.com/Astra9K/HGhub-private/actions/workflows/.github/workflows/release.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai",
+      "repo": "Astra9K/Hentai",
       "name": "Apple Rust Diag",
       "state": "active",
       "level": 2,
@@ -169,11 +184,11 @@
       ],
       "last_time": "2026-12-31T10:41:31+08:00",
       "last_conclusion": "cancelled",
-      "url": "https://github.com/gameuser10000/Hentai/actions/workflows/.github/workflows/apple-rust-diag.yml",
+      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/apple-rust-diag.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai",
+      "repo": "Astra9K/Hentai",
       "name": "Apple builds",
       "state": "active",
       "level": 2,
@@ -183,11 +198,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai/actions/workflows/.github/workflows/ios.yml",
+      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/ios.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai",
+      "repo": "Astra9K/Hentai",
       "name": "Flutter 2.0 Apple only",
       "state": "active",
       "level": 2,
@@ -198,11 +213,11 @@
       ],
       "last_time": "2026-12-31T13:14:16+08:00",
       "last_conclusion": "success",
-      "url": "https://github.com/gameuser10000/Hentai/actions/workflows/.github/workflows/flutter2-apple.yml",
+      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/flutter2-apple.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai",
+      "repo": "Astra9K/Hentai",
       "name": "Flutter 2.0 HarmonyOS HAP",
       "state": "active",
       "level": 2,
@@ -213,11 +228,11 @@
       ],
       "last_time": "2026-12-31T13:39:33+08:00",
       "last_conclusion": "success",
-      "url": "https://github.com/gameuser10000/Hentai/actions/workflows/.github/workflows/flutter2-harmony.yml",
+      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/flutter2-harmony.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai",
+      "repo": "Astra9K/Hentai",
       "name": "Linux desktop",
       "state": "active",
       "level": 2,
@@ -227,11 +242,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai/actions/workflows/.github/workflows/linux-release.yml",
+      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/linux-release.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai",
+      "repo": "Astra9K/Hentai",
       "name": "Native platform build",
       "state": "active",
       "level": 2,
@@ -241,11 +256,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai/actions/workflows/.github/workflows/build.yml",
+      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/build.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai",
+      "repo": "Astra9K/Hentai",
       "name": "PR policy",
       "state": "active",
       "level": 2,
@@ -255,11 +270,25 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai/actions/workflows/.github/workflows/attribution.yml",
+      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/attribution.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai",
+      "repo": "Astra9K/Hentai",
+      "name": "Publish Android OTA channel",
+      "state": "active",
+      "level": 2,
+      "title": "从未运行",
+      "reasons": [
+        "工作流处于 active，但没有任何运行记录"
+      ],
+      "last_time": null,
+      "last_conclusion": null,
+      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/android-ota-publish.yml",
+      "reward": null
+    },
+    {
+      "repo": "Astra9K/Hentai",
       "name": "Publish official sources",
       "state": "active",
       "level": 2,
@@ -269,11 +298,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai/actions/workflows/.github/workflows/publish-sources.yml",
+      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/publish-sources.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai",
+      "repo": "Astra9K/Hentai",
       "name": "Publish official tag translations",
       "state": "active",
       "level": 2,
@@ -283,11 +312,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai/actions/workflows/.github/workflows/publish-tag-translations.yml",
+      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/publish-tag-translations.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai",
+      "repo": "Astra9K/Hentai",
       "name": "Release checks",
       "state": "active",
       "level": 2,
@@ -297,11 +326,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai/actions/workflows/.github/workflows/check.yml",
+      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/check.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai",
+      "repo": "Astra9K/Hentai",
       "name": "Runner Probe",
       "state": "active",
       "level": 2,
@@ -311,11 +340,11 @@
       ],
       "last_time": "2026-12-31T09:00:30+08:00",
       "last_conclusion": "cancelled",
-      "url": "https://github.com/gameuser10000/Hentai/actions/workflows/.github/workflows/runner-probe.yml",
+      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/runner-probe.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai",
+      "repo": "Astra9K/Hentai",
       "name": "Web Docker",
       "state": "active",
       "level": 2,
@@ -325,11 +354,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai/actions/workflows/.github/workflows/web-docker.yml",
+      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/web-docker.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai",
+      "repo": "Astra9K/Hentai",
       "name": "Web Release",
       "state": "active",
       "level": 2,
@@ -339,11 +368,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai/actions/workflows/.github/workflows/web-release.yml",
+      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/web-release.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai",
+      "repo": "Astra9K/Hentai",
       "name": "Web checks",
       "state": "active",
       "level": 2,
@@ -353,11 +382,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai/actions/workflows/.github/workflows/web-ci.yml",
+      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/web-ci.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai",
+      "repo": "Astra9K/Hentai",
       "name": "Windows Release",
       "state": "active",
       "level": 2,
@@ -367,11 +396,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai/actions/workflows/.github/workflows/windows-release.yml",
+      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/windows-release.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai",
+      "repo": "Astra9K/Hentai",
       "name": "Windows checks",
       "state": "active",
       "level": 2,
@@ -381,11 +410,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai/actions/workflows/.github/workflows/windows-ci.yml",
+      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/windows-ci.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai",
+      "repo": "Astra9K/Hentai",
       "name": "全平台发布",
       "state": "active",
       "level": 2,
@@ -395,11 +424,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai/actions/workflows/.github/workflows/release.yml",
+      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/release.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park",
+      "repo": "Astra9K/Hentai-Park",
       "name": "Apple builds",
       "state": "active",
       "level": 2,
@@ -409,11 +438,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park/actions/workflows/.github/workflows/ios.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park/actions/workflows/.github/workflows/ios.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park",
+      "repo": "Astra9K/Hentai-Park",
       "name": "Linux desktop",
       "state": "active",
       "level": 2,
@@ -423,11 +452,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park/actions/workflows/.github/workflows/linux-release.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park/actions/workflows/.github/workflows/linux-release.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park",
+      "repo": "Astra9K/Hentai-Park",
       "name": "Native platform build",
       "state": "active",
       "level": 2,
@@ -437,11 +466,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park/actions/workflows/.github/workflows/build.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park/actions/workflows/.github/workflows/build.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park",
+      "repo": "Astra9K/Hentai-Park",
       "name": "PR policy",
       "state": "active",
       "level": 2,
@@ -451,11 +480,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park/actions/workflows/.github/workflows/attribution.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park/actions/workflows/.github/workflows/attribution.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park",
+      "repo": "Astra9K/Hentai-Park",
       "name": "Publish official sources",
       "state": "active",
       "level": 2,
@@ -465,11 +494,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park/actions/workflows/.github/workflows/publish-sources.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park/actions/workflows/.github/workflows/publish-sources.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park",
+      "repo": "Astra9K/Hentai-Park",
       "name": "Publish official tag translations",
       "state": "active",
       "level": 2,
@@ -479,11 +508,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park/actions/workflows/.github/workflows/publish-tag-translations.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park/actions/workflows/.github/workflows/publish-tag-translations.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park",
+      "repo": "Astra9K/Hentai-Park",
       "name": "Release checks",
       "state": "active",
       "level": 2,
@@ -493,11 +522,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park/actions/workflows/.github/workflows/check.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park/actions/workflows/.github/workflows/check.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park",
+      "repo": "Astra9K/Hentai-Park",
       "name": "Web Docker",
       "state": "active",
       "level": 2,
@@ -507,11 +536,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park/actions/workflows/.github/workflows/web-docker.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park/actions/workflows/.github/workflows/web-docker.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park",
+      "repo": "Astra9K/Hentai-Park",
       "name": "Web Release",
       "state": "active",
       "level": 2,
@@ -521,11 +550,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park/actions/workflows/.github/workflows/web-release.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park/actions/workflows/.github/workflows/web-release.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park",
+      "repo": "Astra9K/Hentai-Park",
       "name": "Web checks",
       "state": "active",
       "level": 2,
@@ -535,11 +564,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park/actions/workflows/.github/workflows/web-ci.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park/actions/workflows/.github/workflows/web-ci.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park",
+      "repo": "Astra9K/Hentai-Park",
       "name": "Windows Release",
       "state": "active",
       "level": 2,
@@ -549,11 +578,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park/actions/workflows/.github/workflows/windows-release.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park/actions/workflows/.github/workflows/windows-release.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park",
+      "repo": "Astra9K/Hentai-Park",
       "name": "Windows checks",
       "state": "active",
       "level": 2,
@@ -563,11 +592,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park/actions/workflows/.github/workflows/windows-ci.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park/actions/workflows/.github/workflows/windows-ci.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park",
+      "repo": "Astra9K/Hentai-Park",
       "name": "全平台发布",
       "state": "active",
       "level": 2,
@@ -577,11 +606,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park/actions/workflows/.github/workflows/release.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park/actions/workflows/.github/workflows/release.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park-private",
+      "repo": "Astra9K/Hentai-Park-private",
       "name": "Apple builds",
       "state": "active",
       "level": 2,
@@ -591,11 +620,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/ios.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/ios.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park-private",
+      "repo": "Astra9K/Hentai-Park-private",
       "name": "Native platform build",
       "state": "active",
       "level": 2,
@@ -605,11 +634,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/build.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/build.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park-private",
+      "repo": "Astra9K/Hentai-Park-private",
       "name": "PR policy",
       "state": "active",
       "level": 2,
@@ -619,11 +648,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/attribution.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/attribution.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park-private",
+      "repo": "Astra9K/Hentai-Park-private",
       "name": "Publish official sources",
       "state": "active",
       "level": 2,
@@ -633,11 +662,11 @@
       ],
       "last_time": "2026-12-29T08:33:27+08:00",
       "last_conclusion": "skipped",
-      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/publish-sources.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/publish-sources.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park-private",
+      "repo": "Astra9K/Hentai-Park-private",
       "name": "Publish official tag translations",
       "state": "active",
       "level": 2,
@@ -647,11 +676,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/publish-tag-translations.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/publish-tag-translations.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park-private",
+      "repo": "Astra9K/Hentai-Park-private",
       "name": "Release checks",
       "state": "active",
       "level": 2,
@@ -661,11 +690,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/check.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/check.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park-private",
+      "repo": "Astra9K/Hentai-Park-private",
       "name": "Web Docker",
       "state": "active",
       "level": 2,
@@ -675,11 +704,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/web-docker.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/web-docker.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park-private",
+      "repo": "Astra9K/Hentai-Park-private",
       "name": "Web Release",
       "state": "active",
       "level": 2,
@@ -689,11 +718,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/web-release.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/web-release.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park-private",
+      "repo": "Astra9K/Hentai-Park-private",
       "name": "Web checks",
       "state": "active",
       "level": 2,
@@ -703,11 +732,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/web-ci.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/web-ci.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park-private",
+      "repo": "Astra9K/Hentai-Park-private",
       "name": "Windows Release",
       "state": "active",
       "level": 2,
@@ -717,11 +746,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/windows-release.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/windows-release.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park-private",
+      "repo": "Astra9K/Hentai-Park-private",
       "name": "Windows checks",
       "state": "active",
       "level": 2,
@@ -731,11 +760,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/windows-ci.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/windows-ci.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Hentai-Park-private",
+      "repo": "Astra9K/Hentai-Park-private",
       "name": "全平台发布",
       "state": "active",
       "level": 2,
@@ -745,11 +774,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Hentai-Park-private/actions/workflows/.github/workflows/release.yml",
+      "url": "https://github.com/Astra9K/Hentai-Park-private/actions/workflows/.github/workflows/release.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Kazumi-private",
+      "repo": "Astra9K/Kazumi-private",
       "name": "PR workflow",
       "state": "active",
       "level": 2,
@@ -759,11 +788,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Kazumi-private/actions/workflows/.github/workflows/pr.yaml",
+      "url": "https://github.com/Astra9K/Kazumi-private/actions/workflows/.github/workflows/pr.yaml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Kazumi-private",
+      "repo": "Astra9K/Kazumi-private",
       "name": "Qoder PR review",
       "state": "active",
       "level": 2,
@@ -773,11 +802,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Kazumi-private/actions/workflows/.github/workflows/qoder-review.yaml",
+      "url": "https://github.com/Astra9K/Kazumi-private/actions/workflows/.github/workflows/qoder-review.yaml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/Kazumi-private",
+      "repo": "Astra9K/Kazumi-private",
       "name": "release",
       "state": "active",
       "level": 2,
@@ -787,11 +816,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/Kazumi-private/actions/workflows/.github/workflows/release.yaml",
+      "url": "https://github.com/Astra9K/Kazumi-private/actions/workflows/.github/workflows/release.yaml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/jm-checkin",
+      "repo": "Astra9K/jm-checkin",
       "name": "Keep Workflow Alive",
       "state": "active",
       "level": 2,
@@ -801,11 +830,11 @@
       ],
       "last_time": null,
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/jm-checkin/actions/workflows/.github/workflows/keepalive.yml",
+      "url": "https://github.com/Astra9K/jm-checkin/actions/workflows/.github/workflows/keepalive.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/LWAT",
+      "repo": "Astra9K/LWAT",
       "name": "GitHub Actions 全账号监控",
       "state": "active",
       "level": 1,
@@ -813,27 +842,27 @@
       "reasons": [
         "命中忽略规则；实际 state=active"
       ],
-      "last_time": "2027-01-01T04:17:19+08:00",
+      "last_time": "2027-01-01T15:58:52+08:00",
       "last_conclusion": null,
-      "url": "https://github.com/gameuser10000/LWAT/actions/workflows/.github/workflows/monitor.yml",
+      "url": "https://github.com/Astra9K/LWAT/actions/workflows/.github/workflows/monitor.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/2048",
+      "repo": "Astra9K/2048",
       "name": "2048 Auto Check-in",
       "state": "active",
       "level": 0,
       "title": "正常",
       "reasons": [
-        "最近应触发 01-01 01:03 北京，仍在 GitHub 调度宽限期内"
+        "按 cron 正常（最近应触发 01-01 01:03 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-31T06:43:53+08:00",
+      "last_time": "2027-01-01T06:36:39+08:00",
       "last_conclusion": "success",
-      "url": "https://github.com/gameuser10000/2048/actions/workflows/.github/workflows/checkin.yml",
-      "reward": "今日已签到"
+      "url": "https://github.com/Astra9K/2048/actions/workflows/.github/workflows/checkin.yml",
+      "reward": "金币+167 · 余额 11249"
     },
     {
-      "repo": "gameuser10000/Hentai",
+      "repo": "Astra9K/Hentai",
       "name": "Check Intel release artifact",
       "state": "active",
       "level": 0,
@@ -843,25 +872,25 @@
       ],
       "last_time": "2026-12-31T14:14:22+08:00",
       "last_conclusion": "success",
-      "url": "https://github.com/gameuser10000/Hentai/actions/workflows/.github/workflows/check-intel.yml",
+      "url": "https://github.com/Astra9K/Hentai/actions/workflows/.github/workflows/check-intel.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/bika-checkin",
+      "repo": "Astra9K/bika-checkin",
       "name": "Bika Daily Check-in",
       "state": "active",
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-31 08:15 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 01-01 08:15 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-31T14:21:13+08:00",
+      "last_time": "2027-01-01T14:54:18+08:00",
       "last_conclusion": "success",
-      "url": "https://github.com/gameuser10000/bika-checkin/actions/workflows/.github/workflows/checkin.yml",
-      "reward": "经验+10 · Lv.1 · EXP 180"
+      "url": "https://github.com/Astra9K/bika-checkin/actions/workflows/.github/workflows/checkin.yml",
+      "reward": "经验+10 · Lv.1 · EXP 190"
     },
     {
-      "repo": "gameuser10000/daily-runner",
+      "repo": "Astra9K/daily-runner",
       "name": "构建一键日常",
       "state": "active",
       "level": 0,
@@ -871,11 +900,11 @@
       ],
       "last_time": "2026-12-29T23:51:30+08:00",
       "last_conclusion": "success",
-      "url": "https://github.com/gameuser10000/daily-runner/actions/workflows/.github/workflows/build.yml",
+      "url": "https://github.com/Astra9K/daily-runner/actions/workflows/.github/workflows/build.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/dsh-jailbreak-workflow",
+      "repo": "Astra9K/dsh-jailbreak-workflow",
       "name": "ci",
       "state": "active",
       "level": 0,
@@ -885,11 +914,11 @@
       ],
       "last_time": "2026-12-07T15:52:09+08:00",
       "last_conclusion": "success",
-      "url": "https://github.com/gameuser10000/dsh-jailbreak-workflow/actions/workflows/.github/workflows/ci.yml",
+      "url": "https://github.com/Astra9K/dsh-jailbreak-workflow/actions/workflows/.github/workflows/ci.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/dsh-workflows",
+      "repo": "Astra9K/dsh-workflows",
       "name": "validate-workflows",
       "state": "active",
       "level": 0,
@@ -899,11 +928,11 @@
       ],
       "last_time": "2026-12-07T15:47:57+08:00",
       "last_conclusion": "success",
-      "url": "https://github.com/gameuser10000/dsh-workflows/actions/workflows/.github/workflows/validate.yml",
+      "url": "https://github.com/Astra9K/dsh-workflows/actions/workflows/.github/workflows/validate.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/gh-status",
+      "repo": "Astra9K/gh-status",
       "name": "pages-build-deployment",
       "state": "active",
       "level": 0,
@@ -911,83 +940,83 @@
       "reasons": [
         "运行正常"
       ],
-      "last_time": "2026-12-31T15:49:51+08:00",
+      "last_time": "2027-01-01T09:44:27+08:00",
       "last_conclusion": "success",
-      "url": "https://github.com/gameuser10000/gh-status/actions/workflows/dynamic/pages/pages-build-deployment",
+      "url": "https://github.com/Astra9K/gh-status/actions/workflows/dynamic/pages/pages-build-deployment",
       "reward": null
     },
     {
-      "repo": "gameuser10000/jm-checkin",
+      "repo": "Astra9K/jm-checkin",
       "name": "JMComic Daily Check-in",
       "state": "active",
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-31 08:15 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 01-01 08:15 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-31T14:06:39+08:00",
+      "last_time": "2027-01-01T14:40:55+08:00",
       "last_conclusion": "success",
-      "url": "https://github.com/gameuser10000/jm-checkin/actions/workflows/.github/workflows/checkin.yml",
-      "reward": "金币+30 · 余额 5370 · EXP+30"
+      "url": "https://github.com/Astra9K/jm-checkin/actions/workflows/.github/workflows/checkin.yml",
+      "reward": "金币+10 · 余额 5735 · EXP+10"
     },
     {
-      "repo": "gameuser10000/microsoft-rewards-auto",
+      "repo": "Astra9K/microsoft-rewards-auto",
       "name": "Keep Alive",
       "state": "active",
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-01 11:00 北京，已有对应运行）"
+        "最近应触发 01-01 11:00 北京，仍在 GitHub 调度宽限期内"
       ],
       "last_time": "2026-12-02T04:23:05+08:00",
       "last_conclusion": "success",
-      "url": "https://github.com/gameuser10000/microsoft-rewards-auto/actions/workflows/.github/workflows/keepalive.yml",
+      "url": "https://github.com/Astra9K/microsoft-rewards-auto/actions/workflows/.github/workflows/keepalive.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/microsoft-rewards-auto",
+      "repo": "Astra9K/microsoft-rewards-auto",
       "name": "Microsoft Rewards Auto",
       "state": "active",
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-31 19:23 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 01-01 12:37 北京，已有对应运行）"
       ],
-      "last_time": "2027-01-01T02:51:27+08:00",
+      "last_time": "2027-01-01T15:01:33+08:00",
       "last_conclusion": "success",
-      "url": "https://github.com/gameuser10000/microsoft-rewards-auto/actions/workflows/.github/workflows/rewards.yml",
+      "url": "https://github.com/Astra9K/microsoft-rewards-auto/actions/workflows/.github/workflows/rewards.yml",
       "reward": "积分+0 · 余额 12952"
     },
     {
-      "repo": "gameuser10000/mihoyo-checkin",
+      "repo": "Astra9K/mihoyo-checkin",
       "name": "miyoushe-checkin",
       "state": "active",
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 01-01 00:03 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 01-01 12:00 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-31T19:41:06+08:00",
+      "last_time": "2027-01-01T05:47:47+08:00",
       "last_conclusion": "success",
-      "url": "https://github.com/gameuser10000/mihoyo-checkin/actions/workflows/.github/workflows/checkin.yml",
-      "reward": "摩拉 x5000 · 信用点 x5000"
+      "url": "https://github.com/Astra9K/mihoyo-checkin/actions/workflows/.github/workflows/checkin.yml",
+      "reward": "冒险家的经验 x3 · 冒险记录 x2"
     },
     {
-      "repo": "gameuser10000/nodeseek-checkin",
+      "repo": "Astra9K/nodeseek-checkin",
       "name": "NodeSeek 自动签到",
       "state": "active",
       "level": 0,
       "title": "正常",
       "reasons": [
-        "最近应触发 01-01 01:30 北京，仍在 GitHub 调度宽限期内"
+        "按 cron 正常（最近应触发 01-01 01:30 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-31T06:51:23+08:00",
+      "last_time": "2027-01-01T06:45:05+08:00",
       "last_conclusion": "success",
-      "url": "https://github.com/gameuser10000/nodeseek-checkin/actions/workflows/.github/workflows/checkin.yml",
-      "reward": "今日已签到 · 鸡腿余额 335"
+      "url": "https://github.com/Astra9K/nodeseek-checkin/actions/workflows/.github/workflows/checkin.yml",
+      "reward": "今日已签到 · 鸡腿余额 337"
     },
     {
-      "repo": "gameuser10000/nte-auto-sign",
+      "repo": "Astra9K/nte-auto-sign",
       "name": "Temporary Windows build",
       "state": "active",
       "level": 0,
@@ -997,22 +1026,22 @@
       ],
       "last_time": "2026-12-17T19:28:31+08:00",
       "last_conclusion": "success",
-      "url": "https://github.com/gameuser10000/nte-auto-sign/actions/workflows/.github/workflows/temp-build-windows.yml",
+      "url": "https://github.com/Astra9K/nte-auto-sign/actions/workflows/.github/workflows/temp-build-windows.yml",
       "reward": null
     },
     {
-      "repo": "gameuser10000/xiaomi-community-auto",
+      "repo": "Astra9K/xiaomi-community-auto",
       "name": "小米社区每日任务",
       "state": "active",
       "level": 0,
       "title": "正常",
       "reasons": [
-        "按 cron 正常（最近应触发 12-31 14:17 北京，已有对应运行）"
+        "按 cron 正常（最近应触发 01-01 14:17 北京，已有对应运行）"
       ],
-      "last_time": "2026-12-31T14:18:10+08:00",
+      "last_time": "2027-01-01T14:51:23+08:00",
       "last_conclusion": "success",
-      "url": "https://github.com/gameuser10000/xiaomi-community-auto/actions/workflows/.github/workflows/checkin.yml",
-      "reward": "成长值+4 · 余额 1413"
+      "url": "https://github.com/Astra9K/xiaomi-community-auto/actions/workflows/.github/workflows/checkin.yml",
+      "reward": "成长值+4 · 余额 1417"
     }
   ]
 }
